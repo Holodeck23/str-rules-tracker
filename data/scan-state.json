@@ -1,90 +1,90 @@
 {
  "austin#0": {
   "fails": 0,
-  "last_ok": "2026-12-09"
+  "last_ok": "2026-12-10"
  },
  "barcelona#0": {
   "fails": 0,
-  "last_ok": "2026-12-09"
+  "last_ok": "2026-12-10"
  },
  "berlin#0": {
   "fails": 0,
-  "last_ok": "2026-12-09"
+  "last_ok": "2026-12-10"
  },
  "budapest#0": {
   "fails": 0,
-  "last_ok": "2026-12-09"
+  "last_ok": "2026-12-10"
  },
  "cape-town#0": {
   "fails": 0,
-  "last_ok": "2026-12-09"
+  "last_ok": "2026-12-10"
  },
  "dublin#0": {
   "fails": 0,
-  "last_ok": "2026-12-09"
+  "last_ok": "2026-12-10"
  },
  "florence#0": {
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-08"
  },
  "london#0": {
   "fails": 0,
-  "last_ok": "2026-12-09"
+  "last_ok": "2026-12-10"
  },
  "miami#0": {
-  "fails": 13,
+  "fails": 14,
   "last_ok": "2026-11-25"
  },
  "miami#1": {
   "fails": 0,
-  "last_ok": "2026-12-09"
+  "last_ok": "2026-12-10"
  },
  "munich#0": {
   "fails": 0,
-  "last_ok": "2026-12-09"
+  "last_ok": "2026-12-10"
  },
  "new-york#0": {
   "fails": 0,
-  "last_ok": "2026-12-09"
+  "last_ok": "2026-12-10"
  },
  "paris#0": {
   "fails": 0,
-  "last_ok": "2026-12-09"
+  "last_ok": "2026-12-10"
  },
  "porto#0": {
   "fails": 0,
-  "last_ok": "2026-12-09"
+  "last_ok": "2026-12-10"
  },
  "prague#0": {
   "fails": 0,
-  "last_ok": "2026-12-09"
+  "last_ok": "2026-12-10"
  },
  "rome#0": {
   "fails": 0,
-  "last_ok": "2026-12-09"
+  "last_ok": "2026-12-10"
  },
  "singapore#0": {
   "fails": 0,
-  "last_ok": "2026-12-09"
+  "last_ok": "2026-12-10"
  },
  "sydney#0": {
   "fails": 0,
-  "last_ok": "2026-12-09"
+  "last_ok": "2026-12-10"
  },
  "tokyo#0": {
   "fails": 0,
-  "last_ok": "2026-12-09"
+  "last_ok": "2026-12-10"
  },
  "toronto#0": {
   "fails": 0,
-  "last_ok": "2026-12-09"
+  "last_ok": "2026-12-10"
  },
  "vancouver#0": {
   "fails": 0,
-  "last_ok": "2026-12-09"
+  "last_ok": "2026-12-10"
  },
  "vienna#0": {
   "fails": 0,
-  "last_ok": "2026-12-09"
+  "last_ok": "2026-12-10"
  }
 }
