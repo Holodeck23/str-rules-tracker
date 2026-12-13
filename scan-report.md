@@ -1,71 +1,61 @@
-# Scan report — 2026-12-12
+# Scan report — 2026-12-13
 
-**4 changed · 0 unreachable · 2 DEAD · 16 quiet**
+**3 changed · 0 unreachable · 2 DEAD · 17 quiet**
 
 ## 🚨 HIGH-SIGNAL CHANGES — read the page, stamp the register
 
 ### porto — https://www.cm-porto.pt
 **Added:**
-> + Passado, presente e futuro evocados nos 50 anos do poder local democrático no Porto
-> + Porto celebra "a grande missão da advocacia" nas comemorações do centenário da Ordem dos Advogados
+> + Norte entrou no último trimestre do ano com o maior crescimento turístico de 2026
+> + Site da STCP premiado por disponibilizar um acesso mais inclusivo a informações sobre transportes
 **Removed:**
-> - Túneis dos Almadas e de Faria Guimarães condicionados ao trânsito durante três dias
-> - Porto 2001: Município prepara programa de iniciativas para valorizar o legado da Capital Europeia da Cultura
-
-### cape-town — https://www.capetown.gov.za
-**Added:**
-> + City invests R6,4m in metro-wide high-mast upgrades, including Langa
-> + The City of Cape Town’s Energy Directorate continues to invest in the maintenance, refurb...
-**Removed:**
-> - Cape Town, MyCiTi has you covered this festive season!
-> - School’s out, the out-of-office replies are on, and the festive season is officially here...
-
-## ⚠ Uncategorized changes — skim these
-
-### barcelona — https://ajuntament.barcelona.cat/turisme/en
-**Added:**
-> + New edition of the ‘City of Barcelona Annual Statistics Report’ published
-> + The current edition sets out social, economic, demographic, cultural and environmental information on the city.
-**Removed:**
-> - Tourism in Barcelona generates 13.2% of the city’s GDP
-> - Barcelona continues to strengthen its position as one of Europe’s leading urban destinations, and tourism continues to play a decisive role in the city’s economic activity.
-> - 42a Convocatòria Premis Alimara
-> - When: Del 01/10/2026 al 02/02/2027
-
-## ℹ Likely fluff (events, calendars)
+> - Autocarro do Pai Natal vai estacionar na Praça dos Leões para espalhar o espírito natalício
+> - Pedro Duarte regressa à "sua" escola para incentivar alunos a arriscar
 
 ### rome — https://www.comune.roma.it
 **Added:**
-> + Il sindaco Gualtieri premia George e Amal Clooney
-> + Riconoscimento Internazionale "Pace ed educazione" alla Clooney Foundation for Justice.
-> + Torna “Christmas for you 2026”, per un Natale di solidarietà
-> + Iniziativa per favorire l’inclusione dei più fragili.
-> + Terzo Paradiso Coppedè, inaugurata installazione artistica a Piazza Mincio
-> + Università, licei, istituzioni e mondo dell’arte per un progetto ispirato a Michelangelo Pistoletto.
-> + "Ama il tuo quartiere" 12 e 13 dicembre
-> + Postazioni nei Municipi I, II, IV, V, VI, VII, VIII, IX, X, XI, XII, XIII, XIV, XV.
-> + Iniziative ed Eventi di Natale
-> + 18 dicembre - 6 gennaio 2027
-> + Christmas in Jazz 2026, i concerti fino al 6 gennaio
-> + Dalle sonorità di New Orleans, allo swing fino al bebop.
+> + Roma al lavoro, ancora aperto l'avviso per enti e aziende
+> + Obiettivo: favorire l'incontro tra domanda e offerta attraverso eventi e iniziative.
+> + "Equus" di Peter Shaffer al Teatro Valle
+> + Un dramma che esplora l’eterno conflitto tra istinto e ragione, controllo e libertà.
+> + 6 dicembre 2026 - 27 gennaio 2027
+> + "Spielberg 80" alla Casa del Cinema
+> + Ampia retrospettiva di 26 titoli per festeggiare gli 80 anni del regista.
+> + "Fuori dal margine", scrittura rap e produzione musicale
+> + Al Centro Socioculturale di Rebibbia, laboratorio per giovani dai 13 ai 18 anni.
+> + 2 dicembre 2026 - 7 marzo 2027
+> + Al Museo di Roma in Trastevere la mostra "Amore mio"
+> + Di Valentina Vannicola, interprete contemporanea della staged photography.
 **Removed:**
-> - Stazione Colosseo-Fori Imperiali Metro C vince Prix Versailles 2026
-> - E' la più bella al mondo. Premio consegnato nella sede UNESCO a Parigi.
-> - “The Infinite City”, la nuova brand identity di Roma
-> - A febbraio la gara europea per il merchandising ufficiale.
+> - Iniziative ed Eventi di Natale
+> - Natale 2026, verso la nuova via Veneto
+> - Tre giorni di eventi per la rinascita di un luogo simbolo di Roma.
 > - "Ama il tuo quartiere" 12 e 13 dicembre
 > - Postazioni nei Municipi I, II, IV, V, VI, VII, VIII, IX, X, XI, XII, XIII, XIV, XV.
-> - Disagio adulti senza dimora
-> - Gelo, nuovi posti letto straordinari per i più fragili
-> - Per segnalazioni attivo H24 numero verde 800 440 022 della Sala Operativa Sociale.
-> - 11 dicembre - 7 gennaio 2027
-> - Terzo Paradiso Coppedè, nuova installazione artistica a Piazza Mincio
-> - Un progetto ispirato all'opera e al pensiero di Michelangelo Pistoletto.
+> - Omaggio a Fritz Lang alla Casa del Cinema
+> - A 50 anni dalla scomparsa del grande cineasta viennese.
+> - Errichetta Festival, al Teatro Garbatella e San Giorgio in Velabro
+> - Un progetto musicale di coesione sociale.
+> - Il Natale secondo Bach, il Maestro Onofri a Santa Cecilia
+> - Il concerto è dedicato a Corrado Augias.
+> - Ruggero Cappuccio porta in scena "Casanova dell’infinita fuga"
+
+### cape-town — https://www.capetown.gov.za
+**Added:**
+> + City forum highlights practical ways for businesses to save water
+> + Water-saving was the theme of the day at the latest Energy Water and Waste Forum (EWWF), ...
+> + Cape Town unites around 220 000 through sport, music, and culture
+> + In a week marked by the spirit of reconciliation, events will unite at least 220 000 peop...
+**Removed:**
+> - Acting now to prevent a water crisis
+> - Statement by Alderman Angus McKenzie, Mayoral Committee Member for Water and Sanitation.
+> - Growing tourism, more jobs and a bumper summer season top the agenda for ...
+> - With a focus on attracting more visitors, growing tourism spend and creating jobs, one of...
 
 ## 🔴 DEAD SOURCES — 3+ days unreachable, replace the URL
 
-- florence: https://www.comune.fi.it — `URLError: <urlopen error timed out>` (4 days)
-- miami: https://www.miamidade.gov/global/economy/neighborhood-compliance/residential-short-term-vacation-rentals.page — `HTTPError: HTTP Error 403: Forbidden` (16 days)
+- florence: https://www.comune.fi.it — `URLError: <urlopen error timed out>` (5 days)
+- miami: https://www.miamidade.gov/global/economy/neighborhood-compliance/residential-short-term-vacation-rentals.page — `HTTPError: HTTP Error 403: Forbidden` (17 days)
 
 ## 👁 Manual-watch sources (IP-walled — check by hand on the digest cadence)
 
@@ -84,6 +74,7 @@
 - vienna (no change)
 - berlin (no change)
 - munich (no change)
+- barcelona (no change)
 - paris (no change)
 - london (no change)
 - dublin (no change)
