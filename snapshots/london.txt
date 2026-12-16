@@ -3,7 +3,7 @@ eVisas: access and use your online immigration status
 Universal Credit account: sign in
 Personal tax account: sign in or set up
 Childcare account: sign in
-Check your State Pension forecast
+Self Assessment tax return: sign in
 Includes eligibility, appeals, tax credits and Universal Credit
 Births, deaths, marriages and care
 Parenting, civil partnerships, divorce and Lasting Power of Attorney
@@ -28,9 +28,9 @@ Includes renewing passports and travel advice by country
 Apply to visit, work, study, settle or seek asylum in the UK
 Working, jobs and pensions
 Includes holidays, finding a job and redundancy
+Find out about Self Assessment tax returns and when they are due.
 Search and apply for jobs in England, Scotland and Wales.
 Check your record to see if you can add more contributions.
-Find out what support is available to help with the cost of living.
 Your government services and information, on the go.
 Find out what the government is doing
 Departments, agencies and public bodies

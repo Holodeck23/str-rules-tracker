@@ -32,7 +32,7 @@
   "last_ok": "2026-12-16"
  },
  "miami#0": {
-  "fails": 19,
+  "fails": 20,
   "last_ok": "2026-11-25"
  },
  "miami#1": {
@@ -80,7 +80,7 @@
   "last_ok": "2026-12-16"
  },
  "vancouver#0": {
-  "fails": 0,
+  "fails": 1,
   "last_ok": "2026-12-16"
  },
  "vienna#0": {
