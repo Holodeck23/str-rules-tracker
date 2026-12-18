@@ -1,70 +1,55 @@
-# Scan report — 2026-12-17
+# Scan report — 2026-12-18
 
-**3 changed · 0 unreachable · 1 DEAD · 18 quiet**
+**3 changed · 3 unreachable · 1 DEAD · 15 quiet**
 
 ## 🚨 HIGH-SIGNAL CHANGES — read the page, stamp the register
 
-### florence — https://www.comune.fi.it
+### cape-town — https://www.capetown.gov.za
 **Added:**
-> + Notizia 10 Dicembre 2026 Natale 2026, tutti gli appuntamenti Un programma diffuso di appuntamenti, installazioni luminose e occasioni di festa nel centro storico e nei quartieri. Dopo la tradizionale 
-> + Una grande festa dedicata soprattutto ai giovani che avrà come protagonista Piazzale Michelangelo, un palcoscenico a cielo aperto per una notte Leggi sul sito tematico a proposito di Super Capodanno a
-> + Bonus ingressi differenziato tra conducenti in base alla residenza, nuova deroga specifica per gli over 75 anni con redditi bassi e aggiornamento dell’elenco dei veicoli inquinanti Leggi sul sito tema
-> + Riapertura della Biblioteca Orticoltura in seguito all'intervento all'impianto di riscaldamento Leggi sul sito tematico a proposito di Biblioteca Orticoltura Notizia 14 Dicembre 2026 Tramvia, Linea 3 
-> + Dal 5 dicembre 200 nuove alberature, disponibili per la piantumazione in tutta la città, da donare e dedicare a una persona Leggi sul sito tematico a proposito di Dona un albero 2026 Notizia 20 Ottobr
-> + Gio Siti tematici Bandi di gara e contratti Sezione di Amministrazione Trasparente Edilizia urbanistica Sito tematico dedicato all'edilizia e urbanistica del Comune di Firenze Firenze Tramvia Sito tem
+> + Cape Town condemns Nersa approval of 43% higher Eskom increase
+> + Nersa approves 8.84% Eskom increase for municipalities
+> + Cape Town’s World-Class Tourism offering earns global recognition
+> + Statement by the City's Mayoral Committee Member for Economic Growth, Alderman James Vos
+> + Task team welcomes judgment that allows authorities to proceed with reloc...
+> + High Court approves Seaforth baboon troop relocation
+> + Festive season traffic fine roadshow draws a crowd
+> + Over 4 000 people resolved 55 000+ fines and warrants
 **Removed:**
-> - Notizia 10 Dicembre 2026 Natale 2026, tutti gli appuntamenti Un programma diffuso di appuntamenti, installazioni luminose e occasioni di festa nel centro storico e nei quartieri. Dopo la tradizionale 
-> - Bonus ingressi differenziato tra conducenti in base alla residenza, nuova deroga specifica per gli over 75 anni con redditi bassi e aggiornamento dell’elenco dei veicoli inquinanti Leggi sul sito tema
-> - Dal 5 dicembre 200 nuove alberature, disponibili per la piantumazione in tutta la città, da donare e dedicare a una persona Leggi sul sito tematico a proposito di Dona un albero 2026 Notizia 20 Ottobr
-> - Mer Siti tematici Bandi di gara e contratti Sezione di Amministrazione Trasparente Edilizia urbanistica Sito tematico dedicato all'edilizia e urbanistica del Comune di Firenze Firenze Tramvia Sito tem
+> - Shop local and soak up the festive spirit at My Cape Town Market
+> - My Cape Town Market returns for festive fun and shopping
+> - Commuters can now upload points and check balances directly via the MyCiT...
+> - Upload points and check MyConnect balances via MyCiTi app
+> - Ten new free-to-use beach wheelchairs deployed at nine beaches
+> - Cape Town beaches become more accessible for everyone
+> - More blooms, less water: Tips for a water-wise garden
+> - Keep your garden blooming while saving water
+
+## ⚠ Uncategorized changes — skim these
+
+### tokyo — https://www.mlit.go.jp/kankocho/minpaku/
+**Added:**
+> + 民泊制度運営システムは帳票サービスリプレイスに伴うリリース作業 のため、                                                                                                        2027年1月6日（水）20:00～21:00 の間、ユーザーのログインを停止いたします。
 
 ## ℹ Likely fluff (events, calendars)
 
-### porto — https://www.cm-porto.pt
+### florence — https://www.comune.fi.it
 **Added:**
-> + Concerto de Bárbara Tinoco adiado para janeiro
-> + São Silvestre do Porto esgota inscrições e conta com 18 mil participantes
-> + Porto firma compromisso com redução de vítimas nas estradas
-> + Autoridade Nacional adverte que "não há desculpas que cheguem" para a sinistralidade rodoviária
-> + Assembleia Municipal aprova orçamento para 2027
+> + Dom Auguri dall’Alto, evento annullato per maltempo
+> + Ven Siti tematici Bandi di gara e contratti Sezione di Amministrazione Trasparente Edilizia urbanistica Sito tematico dedicato all'edilizia e urbanistica del Comune di Firenze Firenze Tramvia Sito tem
 **Removed:**
-> - Relatório de Desenvolvimento Sustentável destaca evolução do Porto e apoia definição de estratégias
-> - STCP ajusta horários durante as férias escolares e a época de Natal
-> - Arca de Natal volta a abrir-se à comunidade para espalhar solidariedade
-> - Adesão à fatura eletrónica e débito direto no serviço de água promove inclusão de pessoas com deficiência
-> - Igreja dos Clérigos celebra 247 anos com concerto natalício
-
-### rome — https://www.comune.roma.it
-**Added:**
-> + Servizio per progettazione architettonica, redazione piano sicurezza in fase di progettazione ed esecuzione, direzione lavori coordinamento della sicurezza in fase di esecuzione per lavori di bonifica
-> + Determinazione Dirigenziale CQ 2393 del 28/11/2026 (D.D. Conto finale)
-> + Fornitura e posa in opera di attrezzature ludiche per l'area ludica di Via Ettore Rolli - PT 20260721
-> + Determinazione Dirigenziale CQ 2400 del 30/11/2026 (D.D. Aggiudicazione definitiva, affidamento e impegno fondi)
-> + Servizio di manutenzione ordinaria del verde verticale e orizzontale nei plessi scolastici in consegna al Municipio Roma XII compreso il pronto intervento
-> + Determinazione Dirigenziale CQ 2373 del 26/11/2026 (D.D. Aggiudicazione definitiva, affidamento e impegno fondi)
-> + Indizione dell'Avviso pubblico per l'assegnazione in concessione per un periodo di anni 10 dei posteggi all'interno del mercato saltuario di Torraccia per la giornata del sabato
-> + Censimento della popolazione e delle abitazioni, chiusura il 23 dicembre
-> + Indicazioni per assolvere all’obbligo di risposta.
-> + A Colle Oppio, “Roma scende sul ghiaccio”
-> + Presenti le olimpioniche Kostner e Lollobrigida.
-> + Online avviso per concorso fotografico artisti under 35
-**Removed:**
-> - Qualità dell'aria. Informazione alla Cittadinanza
-> - Qualità dell'aria. Informazione alla Cittadinanza
-> - Concorso pubblico, per esami, per il conferimento a tempo pieno e indeterminato di n. 800 posti nel profilo professionale di Istruttore Polizia Locale - Area degli Istruttori - Famiglia Vigilanza. Cod
-> - Stazioni Radio Base - Antenne di telefonia mobile presenti sul territorio del Municipio IV
-> - Lavori edili di manutenzione ordinaria incluso pronto intervento, di plessi comunali scolastici e pubblici di competenza del Municipio XII - 2026 - 2027 - Quadrante Ovest (Pisana-Buon Pastore, Massimi
-> - Determinazione Dirigenziale CQ 2183 del 05/11/2026 (D.D. Perizia di variante)
-> - Affidamento in custodia temporanea dell'ex circolo bocciofilo sito in Via Prenestina civ. 320 bis all'Associazione Villa Gordiani Solidale APS
-> - A Colle Oppio, “Roma scende sul ghiaccio”
-> - Presenti le olimpioniche Kostner e Lollobrigida.
-> - Commercio, rafforzati i controlli e le tutele per il centro storico
-> - Avviato il lavoro sui negozi di souvenir.
-> - Inziative ed eventi di Natale
+> - Gio Auguri della sindaca alla Città
+> - Dom Auguri dall’Alto, con Babbo Natale e gli Elfi
+> - Gio Siti tematici Bandi di gara e contratti Sezione di Amministrazione Trasparente Edilizia urbanistica Sito tematico dedicato all'edilizia e urbanistica del Comune di Firenze Firenze Tramvia Sito tem
 
 ## 🔴 DEAD SOURCES — 3+ days unreachable, replace the URL
 
-- miami: https://www.miamidade.gov/global/economy/neighborhood-compliance/residential-short-term-vacation-rentals.page — `HTTPError: HTTP Error 403: Forbidden` (21 days)
+- miami: https://www.miamidade.gov/global/economy/neighborhood-compliance/residential-short-term-vacation-rentals.page — `HTTPError: HTTP Error 403: Forbidden` (22 days)
+
+## ✗ Unreachable today (watching)
+
+- munich: https://stadt.muenchen.de/infos/zweckentfremdung.html — `URLError: <urlopen error [Errno 101] Network is unreachable>` (day 1)
+- porto: https://www.cm-porto.pt — `URLError: <urlopen error timed out>` (day 1)
+- rome: https://www.comune.roma.it — `URLError: <urlopen error timed out>` (day 1)
 
 ## 👁 Manual-watch sources (IP-walled — check by hand on the digest cadence)
 
@@ -82,7 +67,6 @@
 
 - vienna (no change)
 - berlin (no change)
-- munich (no change)
 - barcelona (no change)
 - paris (no change)
 - london (no change)
@@ -92,9 +76,7 @@
 - new-york (no change)
 - miami (alt 2) (no change)
 - austin (no change)
-- tokyo (no change)
 - singapore (no change)
 - sydney (no change)
 - toronto (no change)
 - vancouver (no change)
-- cape-town (no change)
