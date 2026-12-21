@@ -1,56 +1,87 @@
-# Scan report — 2026-12-20
+# Scan report — 2026-12-21
 
-**3 changed · 1 unreachable · 1 DEAD · 17 quiet**
+**4 changed · 1 unreachable · 1 DEAD · 16 quiet**
 
 ## 🚨 HIGH-SIGNAL CHANGES — read the page, stamp the register
 
+### barcelona — https://ajuntament.barcelona.cat/turisme/en
+**Added:**
+> + Barcelona strengthens its information on tourist flats and its commitment to returning them to residential use
+> + Linked to the Pla Viure, the initiative will run from 18 to 31 December 2026 across various channels and locations in the city.
+**Removed:**
+> - Business tourism in Barcelona bolsters employment in the sector
+> - Barcelona consolidates its position as one of Europe's leading destinations for congresses, trade fairs and professional events.
+
 ### rome — https://www.comune.roma.it
 **Added:**
-> + Allerta vento (GIALLA) dalle prime ore di domenica 20/12/2026 e per le successive 18-24 ore e Allerta pioggia (GIALLA) dalle prime ore del mattino di domenica 20/12/2026 e per le successive 24-36 ore
-> + Allerta vento (GIALLA) dalle prime ore di domenica 20/12/2026 e per le successive 18-24 ore e Allerta pioggia (GIALLA) dalle prime ore del mattino di domenica 20/12/2026 e per le successive 24-36 ore
-> + Edilizia residenziale pubblica (E.R.P.)
-> + Diritto all'abitare, dopo 15 anni nuovo bando per case popolari
-> + Previsto a gennaio 2027. Nuovi criteri e punteggi per riconoscere fragilità di oggi.
-> + il nostro nuovo sistema di informazione multicanale ISCRIVITI QUI
-> + Canali di comunicazione: Email - SMS - WhatsApp - App IO
-> + Nomentano, il quartiere dove vissero cinque Nobel
-> + Da Deledda a Montalcini, da Fermi a Bovet e Pirandello: un chilometro di menti geniali.
+> + Innalzamento del livello del Tevere: disposta la prosecuzione della chiusura degli accessi alle banchine nel tratto urbano
+> + Innalzamento del livello del Tevere: disposta la prosecuzione della chiusura degli accessi alle banchine nel tratto urbano
+> + Esigibilità fattura relativa alla liquidazione del II SAL del III Contratto Applicativo di Accordo Quadro per lavori di manutenzione varie nel territorio Municipio XI - Ambito Centrale
+> + Esigibilità liquidazione fattura II SAL III contratto applicativo con DD REP CP/2201/2026
+> + Esigibilità fattura relativa alla liquidazione primo SAL secondo Contratto Applicativo riferito a Manutenzione straordinaria strade e marciapiedi Municipio XI - annualità 2025-2026
+> + Esigibilità liquidazione fattura I SAL II contratto applicativo con DD REP CP/2088/2026
+> + Procedura selettiva pubblica per la copertura ex art. 110 Tuel della posizione dirigenziale Direttore della Direzione Energia e Impianti e della correlata U.O. ATEM del Dipartimento Infrastrutture e L
+> + Aziende agricole di Roma Capitale: avviso pubblico per la manifestazione di interesse per il servizio di gestione della salute e sicurezza sul lavoro - Proroga tempi di presentazione
+> + Nuovo ponte sul Tevere, al via concorso internazionale progettazione
+> + Il Ponte della Cultura collegherà Magliana-Pian Due Torri e Valco San Paolo.
+> + Mannoia, Noemi, Mannarino e D'Agostino sul palco del Circo Massimo
+> + Casal Monastero, ok da Giunta a riqualificazione Parco del Sole
 **Removed:**
-> - Allerta pioggia (GIALLA) dalla tarda serata di venerdì 18/12/2026 e per le successive 24-36 ore
-> - Allerta pioggia (GIALLA) dalla tarda serata di venerdì 18/12/2026 e per le successive 24-36 ore
-> - il nostro nuovo sistema di informazione multicanale ISCRIVITI QUI
-> - Canali di comunicazione: Email - SMS - WhatsApp - App IO
-> - Nomentano, il quartiere dove vissero cinque Nobel
-> - Da Deledda a Montalcini, da Fermi a Bovet e Pirandello: un chilometro di menti geniali.
-> - Sociale, Roma Capitale rafforza la rete del volontariato
-> - Funari: "Il terzo settore risorsa straordinaria di prossimità, ascolto e coesione".
-
-## ℹ Likely fluff (events, calendars)
-
-### porto — https://www.cm-porto.pt
-**Added:**
-> + Jovens dão lição de criatividade e atitude por uma cidade onde sonham no presente
-> + Porto Vivo, SRU reforça competências na regeneração urbana da cidade
-**Removed:**
-> - Município do Porto entregou contratos de apoio para nova época desportiva
-> - Câmara alarga Rede 30 a Contumil, Costa Cabral e Outeiro para reforçar segurança rodoviária
+> - Allerta vento (GIALLA) dalle prime ore di domenica 20/12/2026 e per le successive 18-24 ore e Allerta pioggia (GIALLA) dalle prime ore del mattino di domenica 20/12/2026 e per le successive 24-36 ore
+> - Allerta vento (GIALLA) dalle prime ore di domenica 20/12/2026 e per le successive 18-24 ore e Allerta pioggia (GIALLA) dalle prime ore del mattino di domenica 20/12/2026 e per le successive 24-36 ore
+> - Avviso relativo alle procedure del settore Educativo-Scolastico
+> - Procedura per l'iscrizione all'Albo delle Società Sportive Storiche di Roma Capitale e l'autorizzazione alle insegne commemorative
+> - Istruttoria amministrativa per il riconoscimento delle realtà sportive centenarie e ottuagenarie, rilascio delle targhe e aggiornamento annuale dell'elenco cittadino.
+> - Concessione di Occupazione di Suolo Pubblico Temporanea in Via di Sant'Andrea delle Fratte il 20 dicembre 2026
+> - Concessione di Occupazione di Suolo Pubblico Temporanea il 19 dicembre 2026 in via Andrea Doria n.18
+> - Mannoia, Noemi, Mannarino e D'Agostino sul palco di Circo Massimo
+> - Stati generali dei Lavori Pubblici, circa 5 miliardi di euro di investimenti in 5 anni
+> - Inaugurata nel Municipio II la Biblioteca Alberto Manzi
+> - Da un ex deposito ATAC, virtuoso esempio di rigenerazione urbana.
+> - Centro sportivo Piscine di Torre Spaccata, inaugurato il cantiere
 
 ### florence — https://www.comune.fi.it
 **Added:**
-> + Informazioni dalla Sala Operativa Comunale Bollettino del 19/12/2026 - Allerta Meteo Codice Giallo per Rischio TEMPORALI dalle ore 21:00 del 19/12/2026 fino alle ore 23:59 del 20/12/2026, Allerta Mete
-> + Dal 5 dicembre 200 nuove alberature, disponibili per la piantumazione in tutta la città, da donare e dedicare a una persona Leggi sul sito tematico a proposito di Dona un albero 2026 Eventi Dicembre 2
-> + Dom Siti tematici Bandi di gara e contratti Sezione di Amministrazione Trasparente Edilizia urbanistica Sito tematico dedicato all'edilizia e urbanistica del Comune di Firenze Firenze Tramvia Sito tem
+> + Informazioni dalla Sala Operativa Comunale Bollettino del 20/12/2026 - Allerta Meteo Codice Giallo per Rischio IDROGEOLOGICO in corso fino alle ore 23:59 del 21/12/2026
+> + Notizia 21 Dicembre 2026 Natale 2026, tutti gli appuntamenti Un programma diffuso di appuntamenti, installazioni luminose e occasioni di festa nel centro storico e nei quartieri. Dopo la tradizionale 
+> + Una grande festa dedicata soprattutto ai giovani che avrà come protagonista Piazzale Michelangelo, un palcoscenico a cielo aperto per una notte Leggi sul sito tematico a proposito di Super Capodanno a
+> + Bonus ingressi differenziato tra conducenti in base alla residenza, nuova deroga specifica per gli over 75 anni con redditi bassi e aggiornamento dell’elenco dei veicoli inquinanti Leggi sul sito tema
+> + Lun Siti tematici Bandi di gara e contratti Sezione di Amministrazione Trasparente Edilizia urbanistica Sito tematico dedicato all'edilizia e urbanistica del Comune di Firenze Firenze Tramvia Sito tem
 **Removed:**
-> - Dal 5 dicembre 200 nuove alberature, disponibili per la piantumazione in tutta la città, da donare e dedicare a una persona Leggi sul sito tematico a proposito di Dona un albero 2026 Notizia 20 Ottobr
-> - Sab Siti tematici Bandi di gara e contratti Sezione di Amministrazione Trasparente Edilizia urbanistica Sito tematico dedicato all'edilizia e urbanistica del Comune di Firenze Firenze Tramvia Sito tem
+> - Informazioni dalla Sala Operativa Comunale Bollettino del 19/12/2026 - Allerta Meteo Codice Giallo per Rischio TEMPORALI dalle ore 21:00 del 19/12/2026 fino alle ore 23:59 del 20/12/2026, Allerta Mete
+> - Notizia 18 Dicembre 2026 Natale 2026, tutti gli appuntamenti Un programma diffuso di appuntamenti, installazioni luminose e occasioni di festa nel centro storico e nei quartieri. Dopo la tradizionale 
+> - Una grande festa dedicata soprattutto ai giovani che avrà come protagonista Piazzale Michelangelo, un palcoscenico a cielo aperto per una notte Leggi sul sito tematico a proposito di Super Capodanno a
+> - Bonus ingressi differenziato tra conducenti in base alla residenza, nuova deroga specifica per gli over 75 anni con redditi bassi e aggiornamento dell’elenco dei veicoli inquinanti Leggi sul sito tema
+> - Dom Auguri dall’Alto, evento annullato per maltempo
+> - Dom Siti tematici Bandi di gara e contratti Sezione di Amministrazione Trasparente Edilizia urbanistica Sito tematico dedicato all'edilizia e urbanistica del Comune di Firenze Firenze Tramvia Sito tem
+
+### cape-town — https://www.capetown.gov.za
+**Added:**
+> + Weekly arrests increase by nearly 30%
+> + 458 arrests, 80 491 fines, 3 694 incidents logged
+> + Little Sparks, Big Lessons: City brings festive electricity safety fun to...
+> + Festive electricity safety lessons for children
+> + Reclassification of Newlands swimming pool
+> + Newlands pool reclassification and price increase
+> + City's emergency call takers dialed in for the festive season
+> + PECC provides 24/7 multilingual emergency call support
+**Removed:**
+> - Planned water supply maintenance from 21 to 24 December 2026
+> - Water supply disruptions expected during maintenance
+> - Solar PV authorisation still required, but not ECSA professional sign-off...
+> - ECSA sign-off no longer required for solar PV ≤100 kVA
+> - Major stormwater infrastructure and access paths installed in Masikhule a...
+> - New stormwater infrastructure for Khayelitsha
+> - Landmark court victory for affordable housing and spatial justice in Cape...
+> - Statement by Mayoral Committee member for Human Settlements, Councillor Carl Pophaim
 
 ## 🔴 DEAD SOURCES — 3+ days unreachable, replace the URL
 
-- miami: https://www.miamidade.gov/global/economy/neighborhood-compliance/residential-short-term-vacation-rentals.page — `HTTPError: HTTP Error 403: Forbidden` (24 days)
+- miami: https://www.miamidade.gov/global/economy/neighborhood-compliance/residential-short-term-vacation-rentals.page — `HTTPError: HTTP Error 403: Forbidden` (25 days)
 
 ## ✗ Unreachable today (watching)
 
-- vancouver: https://www2.gov.bc.ca/gov/content/housing-tenancy/short-term-rentals/short-term-rental-legislation — `RemoteDisconnected: Remote end closed connection without response` (day 2)
+- porto: https://www.cm-porto.pt — `URLError: <urlopen error timed out>` (day 1)
 
 ## 👁 Manual-watch sources (IP-walled — check by hand on the digest cadence)
 
@@ -69,7 +100,6 @@
 - vienna (no change)
 - berlin (no change)
 - munich (no change)
-- barcelona (no change)
 - paris (no change)
 - london (no change)
 - dublin (no change)
@@ -82,4 +112,4 @@
 - singapore (no change)
 - sydney (no change)
 - toronto (no change)
-- cape-town (no change)
+- vancouver (no change)
