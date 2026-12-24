@@ -1,87 +1,71 @@
-# Scan report — 2026-12-23
+# Scan report — 2026-12-24
 
-**4 changed · 0 unreachable · 1 DEAD · 17 quiet**
+**3 changed · 2 unreachable · 1 DEAD · 16 quiet**
 
 ## 🚨 HIGH-SIGNAL CHANGES — read the page, stamp the register
 
-### rome — https://www.comune.roma.it
+### porto — https://www.cm-porto.pt
 **Added:**
-> + Indice Qualità dell'Aria del 21.12.2026
-> + Tendenza: In peggioramento
-> + Avviso - Proroga tecnica fino al 31.12.2027 della validità delle concessioni dei posteggi del commercio su area pubblica del Municipio Roma XV in scadenza al 31.12.2026
-> + Interventi di manutenzione straordinaria e adeguamento antincendio presso il plesso scolastico V.H. Girolami – I.C. Margherita Hack Via Manassei PT20260248
-> + Determinazione Dirigenziale CQ 2401 del 30/11/2026 (D.D. Perizia di variante)
-> + Gara aperta finalizzata alla conclusione di accordi quadro per servizi di accoglienza e mensa sociale temporanea H24 in tendostrutture
-> + Aggiudicazione procedure di gara
-> + Gara per la gestione di un Centro di accoglienza H24 destinato a persone adulte con gravi fragilità sociali
-> + Ampliamento del servizio affidato alla Cooperativa Sociale Ambiente e Lavoro
-> + Villa Borghese, presentato il restauro del Padiglione dell'Uccelliera
-> + Concluso il programma di interventi realizzato nell'ambito del PNRR Caputi Mundi.
-> + Natale e Capodanno, come muoversi con il trasporto pubblico locale
+> + Alteração ao Plano Diretor Municipal para viabilizar Centro Nacional de Protonterapia em discussão pública
+> + Nova curta-metragem de Paula Tomás Marques conta com apoio da Filmaporto
+> + Preservação do comércio de proximidade leva Porto à final de prémio europeu
+> + Câmara convida cidadãos a participar na alteração do Regulamento Perequativo e do Plano Diretor Municipal
+> + Conselho Metropolitano aprova investimento de 58,8 milhões de euros para modernizar transportes públicos em 2027
 **Removed:**
-> - Indice Qualità dell'Aria del 20.12.2026
-> - Approvazione elenco beneficiari per l'utilizzazione delle risorse del fondo per l'inclusione delle persone con disabilità destinato alla promozione del benessere e della qualità della vita delle perso
-> - Avviso pubblico per l'assegnazione di n. 7 posteggi nel mercato "Nuovo Bravetta" in Via dei Capasso
-> - Determinazione Dirigenziale CQ 2574 del 17/12/2026 (D.D. Approvazione Avviso Pubblico)
-> - Avviso Pubblico per la manifestazione di interesse rivolto ai Referenti delle Colonie feline di Roma Capitale. Scadenza 29 dicembre 2026, ore 12.00
-> - Avviso Pubblico per la selezione di soggetti idonei allo svolgimento di attività nel campo delle arti figurative su area pubblica nel territorio di Roma Capitale di cui alla Del. A.C. n. 21/2017
-> - aggiornamento del 21.12.2026
-> - Pubblicata all'Albo Pretorio la  Determinazione Dirigenziale  QD rep. 3134 del 17.12.2026  avente ad oggetto: " Presa d'atto delle scelte delle aree e delle localizzazioni da parte dei soggetti idonei
-> - Via libera al Bilancio 2027-2029
-> - Gualtieri: “Bilancio più forte, abbattiamo l'addizionale comunale IRPEF". Scozzese: "Manovra solida per investire sul futuro della città".
-> - "Vivi Cinema Young", ulteriori biglietti per i giovani
-> - Da martedì 22 dicembre oltre 1000 carnet in vendita.
+> - Dia Internacional dos Migrantes celebrado com "Mundos, Culturas e Laços"
+> - "No Porto a Vida é Longa" reforça oferta com novo polo em Ramalde
+> - Presidente da Câmara destaca "intensa atividade municipal" e reafirma compromisso com o futuro do Porto
+> - Seminário diplomático debate energia, geoeconomia, inteligência artificial e internacionalização da cultura
+> - Cooperação com proprietários prevê investimento de 6,5 milhões de euros para intervenção na zona do Regado
 
 ### florence — https://www.comune.fi.it
 **Added:**
-> + Una grande festa dedicata soprattutto ai giovani che avrà come protagonista Piazzale Michelangelo, un palcoscenico a cielo aperto per una notte Leggi sul sito tematico a proposito di Super Capodanno a
 > + Campagna di sensibilizzazione online e offline per invitare a festeggiare nel rispetto di tutti, dire no ai botti e richiamare l’attenzione sulle conseguenze per persone e animali. Leggi sul sito tema
-> + Bonus ingressi differenziato tra conducenti in base alla residenza, nuova deroga specifica per gli over 75 anni con redditi bassi e aggiornamento dell’elenco dei veicoli inquinanti Leggi sul sito tema
 > + Bonus e-bike e cargo bike: domande prorogate al 31 marzo 2027
 > + Incentivi fino a 1000 euro per mezzi a pedalata assistita. C’è tempo fino al 31 marzo 2027 per presentare domanda. Leggi sul sito tematico a proposito di Bonus e-bike e cargo bike: domande prorogate a
-> + Mer Dall’alto arriva la Befana Siti tematici Bandi di gara e contratti Sezione di Amministrazione Trasparente Edilizia urbanistica Sito tematico dedicato all'edilizia e urbanistica del Comune di Firen
+> + Bonus ingressi differenziato tra conducenti in base alla residenza, nuova deroga specifica per gli over 75 anni con redditi bassi e aggiornamento dell’elenco dei veicoli inquinanti Leggi sul sito tema
+> + Dal 1° dicembre 2026 e fino al 31 marzo 2027, è attivo il servizio di accoglienza invernale in strutture adeguate organizzato dal Comune di Firenze e dedicato alle persone senza fissa dimora. Anche i 
+> + Corso gratuito IFTS Food and Beverage Manager – Eccellenze Toscane per nuove professionalità
+> + Iscrizioni fino all'8 gennaio 2027 Leggi sul sito tematico a proposito di Corso gratuito IFTS Food and Beverage Manager – Eccellenze Toscane per nuove professionalità Eventi Dicembre 2026/Gennaio 2027
+> + Mar Dall’alto arriva la Befana
+> + Gio Siti tematici Bandi di gara e contratti Sezione di Amministrazione Trasparente Edilizia urbanistica Sito tematico dedicato all'edilizia e urbanistica del Comune di Firenze Firenze Tramvia Sito tem
 **Removed:**
-> - Una grande festa dedicata soprattutto ai giovani che avrà come protagonista Piazzale Michelangelo, un palcoscenico a cielo aperto per una notte Leggi sul sito tematico a proposito di Super Capodanno a
 > - Campagna di sensibilizzazione online e offline per invitare a festeggiare nel rispetto di tutti, dire no ai botti e richiamare l’attenzione sulle conseguenze per persone e animali. Leggi sul sito tema
 > - Bonus ingressi differenziato tra conducenti in base alla residenza, nuova deroga specifica per gli over 75 anni con redditi bassi e aggiornamento dell’elenco dei veicoli inquinanti Leggi sul sito tema
-> - Mar Siti tematici Bandi di gara e contratti Sezione di Amministrazione Trasparente Edilizia urbanistica Sito tematico dedicato all'edilizia e urbanistica del Comune di Firenze Firenze Tramvia Sito tem
+> - Bonus e-bike e cargo bike: domande prorogate al 31 marzo 2027
+> - Incentivi fino a 1000 euro per mezzi a pedalata assistita. C’è tempo fino al 31 marzo 2027 per presentare domanda. Leggi sul sito tematico a proposito di Bonus e-bike e cargo bike: domande prorogate a
+> - Dal 1° dicembre 2026 e fino al 31 marzo 2027, è attivo il servizio di accoglienza invernale in strutture adeguate organizzato dal Comune di Firenze e dedicato alle persone senza fissa dimora. Anche i 
+> - Dal 5 dicembre 200 nuove alberature, disponibili per la piantumazione in tutta la città, da donare e dedicare a una persona Leggi sul sito tematico a proposito di Dona un albero 2026 Eventi Dicembre 2
+> - Mer Dall’alto arriva la Befana Siti tematici Bandi di gara e contratti Sezione di Amministrazione Trasparente Edilizia urbanistica Sito tematico dedicato all'edilizia e urbanistica del Comune di Firen
 
 ### cape-town — https://www.capetown.gov.za
 **Added:**
-> + City clocks over 63km of water and sewer pipe upgrades for reliable servi...
-> + City invests R652m in water and sewer pipe upgrades
-> + Waste collection continues over festive season
-> + Normal refuse collection on Christmas and New Year's Day
-> + Cape Town’s economy gains momentum: R43,7bn investment, thousands of jobs...
-> + STATEMENT BY THE MAYORAL COMMITTEE MEMBER FOR ECONOMIC GROWTH, ALDERMAN JAMES VOS
+> + No permit application for CTMCA's planned street parade
+> + City clarifies permit status for Cape Town street parades
+> + Mayor joins City teams assisting Joe Slovo residents after devastating fi...
+> + City ramps up disaster response following Joe Slovo fire
+> + Saving water won't be the grinch that stole summer- dam levels 61,1%
+> + Make water saving part of your festive season plans
+> + Additional City customer offices going cashless
+> + City expands cashless payments to more offices in 2027
 **Removed:**
-> - Identikidz programme off to a flying start
-> - More children tagged as festive season peaks
-> - Weekly arrests increase by nearly 30%
-> - 458 arrests, 80 491 fines, 3 694 incidents logged
-> - Little Sparks, Big Lessons: City brings festive electricity safety fun to...
-> - Festive electricity safety lessons for children
-
-## ⚠ Uncategorized changes — skim these
-
-### porto — https://www.cm-porto.pt
-**Added:**
-> + Dia Internacional dos Migrantes celebrado com "Mundos, Culturas e Laços"
-> + "No Porto a Vida é Longa" reforça oferta com novo polo em Ramalde
-> + Presidente da Câmara destaca "intensa atividade municipal" e reafirma compromisso com o futuro do Porto
-> + Seminário diplomático debate energia, geoeconomia, inteligência artificial e internacionalização da cultura
-> + Cooperação com proprietários prevê investimento de 6,5 milhões de euros para intervenção na zona do Regado
-**Removed:**
-> - Poder local distinguido com Prémio Direitos Humanos da Assembleia da República
-> - Teatro Municipal do Porto com onze espetáculos nas listas de melhores do ano
-> - Visitas promovem aproximação cada vez mais transversal entre as pessoas e os bairros
-> - Germano Silva, "nome imprescindível na nossa memória", homenageado pelo Presidente da República na Câmara do Porto
-> - São Silvestre enche ruas da cidade de atletas com espírito natalício
-> - Reunião Pública de Executivo
+> - City clocks over 63km of water and sewer pipe upgrades for reliable servi...
+> - City invests R652m in water and sewer pipe upgrades
+> - Waste collection continues over festive season
+> - Normal refuse collection on Christmas and New Year's Day
+> - Cape Town’s economy gains momentum: R43,7bn investment, thousands of jobs...
+> - STATEMENT BY THE MAYORAL COMMITTEE MEMBER FOR ECONOMIC GROWTH, ALDERMAN JAMES VOS
+> - Mayoral Minute 2026: A new chapter for Cape Town, and a new sense of poss...
+> - Mayoral Minute by Mayor Geordin Hill-Lewis
 
 ## 🔴 DEAD SOURCES — 3+ days unreachable, replace the URL
 
-- miami: https://www.miamidade.gov/global/economy/neighborhood-compliance/residential-short-term-vacation-rentals.page — `HTTPError: HTTP Error 403: Forbidden` (27 days)
+- miami: https://www.miamidade.gov/global/economy/neighborhood-compliance/residential-short-term-vacation-rentals.page — `HTTPError: HTTP Error 403: Forbidden` (28 days)
+
+## ✗ Unreachable today (watching)
+
+- rome: https://www.comune.roma.it — `URLError: <urlopen error timed out>` (day 1)
+- vancouver: https://www2.gov.bc.ca/gov/content/housing-tenancy/short-term-rentals/short-term-rental-legislation — `RemoteDisconnected: Remote end closed connection without response` (day 1)
 
 ## 👁 Manual-watch sources (IP-walled — check by hand on the digest cadence)
 
@@ -113,4 +97,3 @@
 - singapore (no change)
 - sydney (no change)
 - toronto (no change)
-- vancouver (no change)
