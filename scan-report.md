@@ -1,54 +1,64 @@
-# Scan report — 2026-12-26
+# Scan report — 2026-12-27
 
-**2 changed · 0 unreachable · 1 DEAD · 19 quiet**
+**4 changed · 0 unreachable · 1 DEAD · 17 quiet**
 
-## ℹ Likely fluff (events, calendars)
+## 🚨 HIGH-SIGNAL CHANGES — read the page, stamp the register
+
+### porto — https://www.cm-porto.pt
+**Added:**
+> + De Cabanilles a Miles Davis: órgãos históricos dos Clérigos abrem novos territórios ao jazz
+> + Câmara do Porto lamenta falecimento de Gastão Teixeira ("Lobo do Mar")
+> + Histórias da Cidade: O cheiro a canela e granito húmido nas memórias do Natal de outros tempos
+**Removed:**
+> - Nova curta-metragem de Paula Tomás Marques conta com apoio da Filmaporto
+> - Preservação do comércio de proximidade leva Porto à final de prémio europeu
+> - Câmara convida cidadãos a participar na alteração do Regulamento Perequativo e do Plano Diretor Municipal
 
 ### rome — https://www.comune.roma.it
 **Added:**
-> + Allerta Vento (GIALLA) dalla serata del 25 dicembre 2026 e per le successive 24-36 ore
-> + Allerta Vento (GIALLA) dalla serata del 25 dicembre 2026 e per le successive 24-36 ore
-> + Cosa sapere e cosa fare in caso di forte vento
-> + Indice Qualità dell'Aria del 23.12.2026
-> + Gara per l'affidamento di servizi di accoglienza rivolti a persone migranti vulnerabili in ambito circuito C.A.R.I. suddivisa in 8 lotti
-> + Affidato il servizio per il periodo dal 1° gennaio 2027 al 31 marzo 2028.
-> + Avviso Pubblico per assegnazione in concessione di n. 16 posteggi per esercizio del commercio su aree pubbliche nel Mercato saltuario Centroni - giorno di svolgimento venerdì
-> + Indizione dell'Avviso Pubblico per l'assegnazione in concessione per la durata di anni 10 dei posteggi per l'esercizio del commercio su aree pubbliche nel Mercato PORTUENSE – BOSCO DEGLI ARVALI
-> + Avviso Pubblico concessione posteggi commercio su aree pubbliche con DD REP CP/2353/2026
-> + Indizione dell'Avviso Pubblico per l'assegnazione in concessione per la durata di anni 10 dei posteggi per l'esercizio del commercio su aree pubbliche nel Mercato CORVIALE
-> + Avviso Pubblico concessione posteggi commercio su aree pubbliche con DD REP CP/2343/2026
-> + Campidoglio, per la prima volta apre al pubblico sito dei Grottoni
+> + Ponte Flaminio, tornano a brillare le otto lanterne storiche
+> + Completato il percorso di riqualificazione della struttura che collega i Municipi II e XV.
+> + Monopattini e biciclette, istituita commissione su sicurezza stradale
+> + Il Sindaco ha firmato l'ordinanza: entro 90 giorni una relazione pubblica su analisi dei rischi.
+> + Natale e Capodanno, come muoversi con il trasporto pubblico locale
+> + Tutti gli orari del servizio.
+> + A Casa Vittoria un villaggio di babbo natale per bimbi e anziani
+> + Gualtieri-Funari: "Roma non lascia indietro nessuno".
+> + Mannoia, Noemi, Mannarino e D'Agostino sul palco del Circo Massimo
+> + Il 31 dicembre, dalle 21, evento gratuito con il cantautorato romano e la musica dance.
 **Removed:**
-> - Innalzamento del livello del Tevere: disposta la prosecuzione della chiusura degli accessi alle banchine nel tratto urbano
-> - Innalzamento del livello del Tevere: disposta la prosecuzione della chiusura degli accessi alle banchine nel tratto urbano
-> - Indice Qualità dell'Aria del 21.12.2026
-> - Tendenza: In peggioramento
-> - Avviso - Proroga tecnica fino al 31.12.2027 della validità delle concessioni dei posteggi del commercio su area pubblica del Municipio Roma XV in scadenza al 31.12.2026
-> - Interventi di manutenzione straordinaria e adeguamento antincendio presso il plesso scolastico V.H. Girolami – I.C. Margherita Hack Via Manassei PT20260248
-> - Determinazione Dirigenziale CQ 2401 del 30/11/2026 (D.D. Perizia di variante)
-> - Gara aperta finalizzata alla conclusione di accordi quadro per servizi di accoglienza e mensa sociale temporanea H24 in tendostrutture
-> - Aggiudicazione procedure di gara
-> - Gara per la gestione di un Centro di accoglienza H24 destinato a persone adulte con gravi fragilità sociali
-> - Ampliamento del servizio affidato alla Cooperativa Sociale Ambiente e Lavoro
-> - Villa Borghese, presentato il restauro del Padiglione dell'Uccelliera
+> - Natale e Capodanno, come muoversi con il trasporto pubblico locale
+> - Tutti gli orari del servizio.
+> - A Casa Vittoria un villaggio di babbo natale per bimbi e anziani
+> - Gualtieri-Funari: "Roma non lascia indietro nessuno".
+> - Metro B, inaugurato il nuovo treno Hitachi
+> - Viaggio di prova con il sindaco Gualtieri, l'Assessore Patanè e i vertici Atac.
+> - Mannoia, Noemi, Mannarino e D'Agostino sul palco del Circo Massimo
+> - Il 31 dicembre, dalle 21, evento gratuito con il cantautorato romano e la musica dance.
+> - Inaugurato Giardino di Via Giulia
+> - Spazio abbandonato per anni diventa un'oasi nel cuore di Roma.
+
+### cape-town — https://www.capetown.gov.za
+**Added:**
+> + Cape Town prepares for Tweede Nuwe Jaar celebrations
+> + Cape Town Street Parade permit application being finalised
+**Removed:**
+> - Saving water won't be the grinch that stole summer- dam levels 61,1%
+> - Make water saving part of your festive season plans
+
+## ℹ Likely fluff (events, calendars)
 
 ### florence — https://www.comune.fi.it
 **Added:**
-> + Bonus ingressi differenziato tra conducenti in base alla residenza, nuova deroga specifica per gli over 75 anni con redditi bassi e aggiornamento dell’elenco dei veicoli inquinanti Leggi sul sito tema
-> + Dal 1° dicembre 2026 e fino al 31 marzo 2027, è attivo il servizio di accoglienza invernale in strutture adeguate organizzato dal Comune di Firenze e dedicato alle persone senza fissa dimora. Anche i 
-> + Museo di Santa Maria Novella
-> + Dal 1° dicembre si accede al complesso monumentale di Santa Maria Novella solamente dalla biglietteria di Piazza Santa Maria Novella, 18 Leggi sul sito tematico a proposito di Museo di Santa Maria Nov
-> + Sab Siti tematici Bandi di gara e contratti Sezione di Amministrazione Trasparente Edilizia urbanistica Sito tematico dedicato all'edilizia e urbanistica del Comune di Firenze Firenze Tramvia Sito tem
+> + Campagna di sensibilizzazione online e offline per invitare a festeggiare nel rispetto di tutti, dire no ai botti e richiamare l’attenzione sulle conseguenze per persone e animali. Leggi sul sito tema
+> + Dom Siti tematici Bandi di gara e contratti Sezione di Amministrazione Trasparente Edilizia urbanistica Sito tematico dedicato all'edilizia e urbanistica del Comune di Firenze Firenze Tramvia Sito tem
 **Removed:**
-> - Bonus ingressi differenziato tra conducenti in base alla residenza, nuova deroga specifica per gli over 75 anni con redditi bassi e aggiornamento dell’elenco dei veicoli inquinanti Leggi sul sito tema
-> - Dal 1° dicembre 2026 e fino al 31 marzo 2027, è attivo il servizio di accoglienza invernale in strutture adeguate organizzato dal Comune di Firenze e dedicato alle persone senza fissa dimora. Anche i 
-> - Corso gratuito IFTS Food and Beverage Manager – Eccellenze Toscane per nuove professionalità
-> - Iscrizioni fino all'8 gennaio 2027 Leggi sul sito tematico a proposito di Corso gratuito IFTS Food and Beverage Manager – Eccellenze Toscane per nuove professionalità Eventi Dicembre 2026/Gennaio 2027
-> - Gio Siti tematici Bandi di gara e contratti Sezione di Amministrazione Trasparente Edilizia urbanistica Sito tematico dedicato all'edilizia e urbanistica del Comune di Firenze Firenze Tramvia Sito tem
+> - Campagna di sensibilizzazione online e offline per invitare a festeggiare nel rispetto di tutti, dire no ai botti e richiamare l’attenzione sulle conseguenze per persone e animali. Leggi sul sito tema
+> - Sab Siti tematici Bandi di gara e contratti Sezione di Amministrazione Trasparente Edilizia urbanistica Sito tematico dedicato all'edilizia e urbanistica del Comune di Firenze Firenze Tramvia Sito tem
 
 ## 🔴 DEAD SOURCES — 3+ days unreachable, replace the URL
 
-- miami: https://www.miamidade.gov/global/economy/neighborhood-compliance/residential-short-term-vacation-rentals.page — `HTTPError: HTTP Error 403: Forbidden` (30 days)
+- miami: https://www.miamidade.gov/global/economy/neighborhood-compliance/residential-short-term-vacation-rentals.page — `HTTPError: HTTP Error 403: Forbidden` (31 days)
 
 ## 👁 Manual-watch sources (IP-walled — check by hand on the digest cadence)
 
@@ -68,7 +78,6 @@
 - berlin (no change)
 - munich (no change)
 - barcelona (no change)
-- porto (no change)
 - paris (no change)
 - london (no change)
 - dublin (no change)
@@ -82,4 +91,3 @@
 - sydney (no change)
 - toronto (no change)
 - vancouver (no change)
-- cape-town (no change)
