@@ -1,2 +1,2 @@
-1 high-signal change(s): porto
+3 high-signal change(s): barcelona, rome, florence
 1 dead source(s): miami
