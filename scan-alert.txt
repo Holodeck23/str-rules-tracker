@@ -1,2 +1,2 @@
-3 high-signal change(s): rome, florence, cape-town
+2 high-signal change(s): rome, florence
 1 dead source(s): miami
